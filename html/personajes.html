@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personajes · Guardianes del Planeta</title>
+  <meta name="description" content="Guardianes del Planeta: juego educativo por turnos para cuidar un bosque de la Amazonía colombiana. Proyecto JEAE.">
+  <meta name="theme-color" content="#2f9e5b">
+  <link rel="icon" type="image/svg+xml" href="../assets/emblema.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="personajes" data-root="../">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header" id="cabecera">
+  <a class="logo" href="../index.html" aria-label="Guardianes del Planeta — ir al inicio">
+    <span class="logo__l1" aria-hidden="true"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span>
+    <span class="logo__l2" aria-hidden="true">DEL PLANETA</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="../index.html">Inicio</a>
+    <a href="juego.html">El juego</a>
+    <a href="historia.html">Historia</a>
+    <a href="personajes.html" class="is-active" aria-current="page">Personajes</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="prueba.html">Prueba</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section class="section section--first section--sky" id="personajes">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">Personajes</p>
+      <h2>Conoce a quienes viven (y amenazan) el bosque</h2>
+    </header>
+
+    <div class="chars reveal" id="chars">
+      <div class="chars__stage" id="charStage">
+        <img id="charImg" src="../assets/guardian.svg" alt="">
+        <span class="chars__role" id="charRole"></span>
+      </div>
+      <div class="chars__info" aria-live="polite">
+        <h3 id="charName"></h3>
+        <p id="charDesc"></p>
+        <ul class="chars__stats" id="charStats"></ul>
+        <p class="chars__fact" id="charFact"></p>
+      </div>
+      <div class="chars__picker" role="tablist" aria-label="Elegir personaje" id="charPicker"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand">
+      <div class="logo logo--foot" aria-hidden="true"><span class="logo__l1"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span><span class="logo__l2">DEL PLANETA</span></div>
+      <p><strong>JEAE</strong> · Juegos Educativos, Aprende y Enseña</p>
+      <p>Fundación Universitaria San Mateo</p>
+    </div>
+    <div>
+      <h4>Integrantes</h4>
+      <ul>
+        <li>Diego Alejandro Orjuela Quiroga</li>
+        <li>Kewin Alexis Sanchez Tique</li>
+        <li>Andres Felipe Saavedra</li>
+      </ul>
+      <h4>Docente</h4>
+      <p>José Miguel Santana Cardenas</p>
+    </div>
+  </div>
+  <p class="footer__legal wrap">Proyecto académico sin fines comerciales. Personajes e ilustraciones originales del proyecto.</p>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prueba · Guardianes del Planeta</title>
+  <meta name="description" content="Guardianes del Planeta: juego educativo por turnos para cuidar un bosque de la Amazonía colombiana. Proyecto JEAE.">
+  <meta name="theme-color" content="#2f9e5b">
+  <link rel="icon" type="image/svg+xml" href="../assets/emblema.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="prueba" data-root="../">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header" id="cabecera">
+  <a class="logo" href="../index.html" aria-label="Guardianes del Planeta — ir al inicio">
+    <span class="logo__l1" aria-hidden="true"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span>
+    <span class="logo__l2" aria-hidden="true">DEL PLANETA</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="../index.html">Inicio</a>
+    <a href="juego.html">El juego</a>
+    <a href="historia.html">Historia</a>
+    <a href="personajes.html">Personajes</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="prueba.html" class="is-active" aria-current="page">Prueba</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section class="section section--first section--play" id="prueba">
+  <div class="wrap">
+    <header class="section__head section__head--light reveal">
+      <p class="eyebrow">Prueba</p>
+      <h2>Juega la demo</h2>
+      <p class="lead">Versión de prueba en el navegador. Estás al mando de un bosque con 40 de oxígeno: sobrevive 6 turnos y consigue las 3 estrellas.</p>
+    </header>
+
+    <!-- SIMULADOR JUGABLE -->
+    <div class="sim reveal" id="sim">
+      <div class="sim__stage" id="stage">
+        <img class="sim__bg" src="../assets/bg-juego.svg" alt="">
+        <div class="hud hud--o2" aria-live="polite">
+          <img src="../assets/oxi.svg" alt="" width="52" height="46">
+          <div class="hud__body">
+            <span class="hud__label">Oxígeno <b id="o2Num">40</b> / <span id="o2Max">200</span></span>
+            <span class="meter"><i id="o2Bar"></i></span>
+          </div>
+          <span class="hud__delta" id="o2Delta" aria-hidden="true"></span>
+        </div>
+        <div class="hud hud--turn"><span>Turno <b id="turnNum">1</b> / <span id="turnMax">6</span></span><span class="pips" id="pips" aria-hidden="true"></span></div>
+        <div class="sim__actors" id="actors"></div>
+        <div class="sim__fx" id="fx" aria-hidden="true"></div>
+
+        <div class="sim__end" id="end" hidden>
+          <div class="end__card" role="dialog" aria-modal="false" aria-labelledby="endTitle">
+            <div class="stars" id="endStars" aria-hidden="true"></div>
+            <h3 id="endTitle"></h3>
+            <p id="endText"></p>
+            <p class="end__sum" id="endSum"></p>
+            <div class="end__btns"><button class="btn btn--green" id="btnAgain">Jugar otra vez</button><a class="btn btn--ghost" href="juego.html">Cómo funciona</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sim__under">
+        <div class="event" id="eventCard">
+          <p class="eyebrow" id="evTag">Evento</p>
+          <h3 id="evQ"></h3>
+          <p id="evCtx"></p>
+          <div class="opts" id="opts"></div>
+          <div class="result" id="result" hidden>
+            <ul class="result__msgs" id="resMsgs"></ul>
+            <p class="result__cycle" id="resCycle"></p>
+            <p class="result__fact" id="resFact"></p>
+            <button class="btn btn--green" id="btnNext">Siguiente turno</button>
+          </div>
+        </div>
+        <aside class="logbook" aria-label="Bitácora del bosque">
+          <h4>Bitácora</h4>
+          <ol id="log" aria-live="polite"><li class="log--empty">Aquí se irán anotando tus decisiones.</li></ol>
+          <p class="logbook__best" id="best" hidden></p>
+        </aside>
+      </div>
+    </div>
+
+    <!-- INTERFACES DEL JUEGO FINAL (bocetos) -->
+    <div class="mockups reveal">
+      <header class="mockups__head">
+        <p class="eyebrow">Así será el juego</p>
+        <h3>Interfaces del juego completo</h3>
+        <p>Bocetos de las pantallas que tendrá la versión final del juego.</p>
+      </header>
+
+      <div class="mock-tabs" role="tablist" aria-label="Pantallas del juego">
+        <button role="tab" id="mt-menu" aria-selected="true" aria-controls="mp-menu">Menú principal</button>
+        <button role="tab" id="mt-hud" aria-selected="false" aria-controls="mp-hud" tabindex="-1">Bosque y HUD</button>
+        <button role="tab" id="mt-ev" aria-selected="false" aria-controls="mp-ev" tabindex="-1">Evento por turnos</button>
+        <button role="tab" id="mt-fin" aria-selected="false" aria-controls="mp-fin" tabindex="-1">Fin de partida</button>
+      </div>
+
+      <!-- Menú -->
+      <div class="mock-panel" role="tabpanel" id="mp-menu" aria-labelledby="mt-menu">
+        <div class="mock mock--menu" aria-hidden="true">
+          <img class="mock__bg" src="../assets/scene-bosque.svg" alt="">
+          <div class="mock__veil"></div>
+          <div class="mock__menu">
+            <div class="logo logo--mock"><span class="logo__l1"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span><span class="logo__l2">DEL PLANETA</span></div>
+            <span class="mbtn mbtn--play">Jugar</span><span class="mbtn">Cómo jugar</span><span class="mbtn">Mi perfil</span><span class="mbtn mbtn--ghost">Salir</span>
+          </div>
+          <span class="pin" style="left:41%;top:22%">1</span>
+          <span class="pin" style="left:25.5%;top:44%">2</span>
+          <span class="pin" style="left:25%;top:66%">3</span>
+        </div>
+        <ol class="notes"><li>Logo del juego.</li><li>Botón principal para empezar una partida nueva.</li><li>Acceso al tutorial, al perfil del jugador y para salir.</li></ol>
+      </div>
+
+      <!-- HUD -->
+      <div class="mock-panel" role="tabpanel" id="mp-hud" aria-labelledby="mt-hud" hidden>
+        <div class="mock mock--hud" aria-hidden="true">
+          <img class="mock__bg" src="../assets/bg-juego.svg" alt="">
+          <div class="mock__hudo2"><img src="../assets/oxi.svg" alt=""><div><b>O₂ 40 / 200</b><span class="meter"><i style="width:20%"></i></span></div></div>
+          <div class="mock__turn">Turno 1 / 6</div>
+          <div class="mock__actor" style="left:18%;width:25%"><img src="../assets/lupuna.svg" alt=""><span class="mock__tag">Lupuna <i><b style="width:100%"></b></i></span></div>
+          <div class="mock__actor" style="left:42%;width:15%"><img src="../assets/cedro.svg" alt=""><span class="mock__tag">Cedro <i><b style="width:80%"></b></i></span></div>
+          <div class="mock__actor" style="left:86%;width:22%"><img src="../assets/tractor.svg" alt=""><span class="mock__tag mock__tag--bad">T-800 <i><b style="width:100%"></b></i></span></div>
+          <div class="mock__bottom"><span>Pausa</span><span>Bitácora</span><span>Sonido</span></div>
+          <span class="pin" style="left:28%;top:6%">1</span>
+          <span class="pin" style="left:96%;top:5%">2</span>
+          <span class="pin" style="left:30%;top:68%">3</span>
+          <span class="pin" style="left:75%;top:60%">4</span>
+        </div>
+        <ol class="notes"><li>Medidor de oxígeno del bosque (HUD).</li><li>Contador de turnos.</li><li>Cada árbol muestra su barra de salud.</li><li>Las amenazas (tractor) se muestran en rojo.</li></ol>
+      </div>
+
+      <!-- Evento -->
+      <div class="mock-panel" role="tabpanel" id="mp-ev" aria-labelledby="mt-ev" hidden>
+        <div class="mock mock--ev" aria-hidden="true">
+          <img class="mock__bg" src="../assets/bg-juego.svg" alt="">
+          <div class="mock__dim"></div>
+          <div class="mock__dialog">
+            <img class="mock__portrait" src="../assets/guardian.svg" alt="">
+            <div class="mock__dtxt">
+              <span class="eyebrow">Turno 1 · Amenaza</span>
+              <b>El Tractor T-800 se acerca al bosque</b>
+              <p>Se escucha el rugido de la maquinaria entre los árboles…</p>
+              <div class="mock__opts"><span class="mbtn mbtn--a">A · Bloquear el camino</span><span class="mbtn mbtn--b">B · Ignorarlo</span></div>
+            </div>
+          </div>
+          <span class="pin" style="left:12%;top:49%">1</span>
+          <span class="pin" style="left:72%;top:63%">2</span>
+          <span class="pin" style="left:60.5%;top:76.5%">3</span>
+        </div>
+        <ol class="notes"><li>El Guardián presenta la situación.</li><li>Pregunta del evento del turno.</li><li>Dos opciones; cada una tiene consecuencias distintas.</li></ol>
+      </div>
+
+      <!-- Fin -->
+      <div class="mock-panel" role="tabpanel" id="mp-fin" aria-labelledby="mt-fin" hidden>
+        <div class="mock mock--fin" aria-hidden="true">
+          <div class="mock__end mock__end--win">
+            <img src="../assets/guardian.svg" alt="">
+            <div class="stars stars--sm"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.7 7.4L12 18l-6.6 4 1.7-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.7 7.4L12 18l-6.6 4 1.7-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.7 7.4L12 18l-6.6 4 1.7-7.4-5.6-5 7.5-.7z"/></svg></div>
+            <b>¡Guardián del Planeta!</b><span>O₂ final: 187 / 200</span>
+          </div>
+          <div class="mock__end mock__end--lose">
+            <img src="../assets/tocon.svg" alt="">
+            <div class="stars stars--sm stars--off"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.7 7.4L12 18l-6.6 4 1.7-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.7 7.4L12 18l-6.6 4 1.7-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.7 7.4L12 18l-6.6 4 1.7-7.4-5.6-5 7.5-.7z"/></svg></div>
+            <b>Colapso ecológico</b><span>O₂ final: 0 / 200</span>
+          </div>
+        </div>
+        <ol class="notes"><li>Victoria: oxígeno alto al terminar los 6 turnos (hasta 3 estrellas).</li><li>Derrota: el oxígeno llega a 0 y se activa el colapso ecológico.</li></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand">
+      <div class="logo logo--foot" aria-hidden="true"><span class="logo__l1"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span><span class="logo__l2">DEL PLANETA</span></div>
+      <p><strong>JEAE</strong> · Juegos Educativos, Aprende y Enseña</p>
+      <p>Fundación Universitaria San Mateo</p>
+    </div>
+    <div>
+      <h4>Integrantes</h4>
+      <ul>
+        <li>Diego Alejandro Orjuela Quiroga</li>
+        <li>Kewin Alexis Sanchez Tique</li>
+        <li>Andres Felipe Saavedra</li>
+      </ul>
+      <h4>Docente</h4>
+      <p>José Miguel Santana Cardenas</p>
+    </div>
+  </div>
+  <p class="footer__legal wrap">Proyecto académico sin fines comerciales. Personajes e ilustraciones originales del proyecto.</p>
+</footer>
+
+<script src="../js/modelo.js"></script>
+<script src="../js/simulador.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

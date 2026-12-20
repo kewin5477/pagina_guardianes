@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Historia · Guardianes del Planeta</title>
+  <meta name="description" content="Guardianes del Planeta: juego educativo por turnos para cuidar un bosque de la Amazonía colombiana. Proyecto JEAE.">
+  <meta name="theme-color" content="#2f9e5b">
+  <link rel="icon" type="image/svg+xml" href="../assets/emblema.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="historia" data-root="../">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header" id="cabecera">
+  <a class="logo" href="../index.html" aria-label="Guardianes del Planeta — ir al inicio">
+    <span class="logo__l1" aria-hidden="true"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span>
+    <span class="logo__l2" aria-hidden="true">DEL PLANETA</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="../index.html">Inicio</a>
+    <a href="juego.html">El juego</a>
+    <a href="historia.html" class="is-active" aria-current="page">Historia</a>
+    <a href="personajes.html">Personajes</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="prueba.html">Prueba</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section class="section section--first section--forest" id="historia">
+  <div class="wrap">
+    <header class="section__head section__head--light reveal">
+      <p class="eyebrow">Historia</p>
+      <h2>La historia del bosque</h2>
+      <p class="lead">El juego parte de un problema real: la deforestación en la Amazonía colombiana. Así lo cuenta en cuatro capítulos.</p>
+    </header>
+
+    <ol class="story">
+      <li class="chapter reveal">
+        <div class="chapter__art" style="--bg:linear-gradient(160deg,#7fd0ff,#d8f5e0)"><img src="../assets/lupuna.svg" alt="" loading="lazy"></div>
+        <div class="chapter__txt">
+          <span class="chapter__n">Capítulo 1</span>
+          <h3>Un bosque que respira</h3>
+          <p>Árboles como la Lupuna Centenaria y el Cedro Amazónico convierten el dióxido de carbono en oxígeno mediante la fotosíntesis. Mientras estén sanos, el bosque produce el aire que lo mantiene vivo.</p>
+        </div>
+      </li>
+      <li class="chapter reveal">
+        <div class="chapter__art" style="--bg:linear-gradient(160deg,#ffb36b,#ffe2a8)"><img src="../assets/tractor.svg" alt="" loading="lazy"></div>
+        <div class="chapter__txt">
+          <span class="chapter__n">Capítulo 2</span>
+          <h3>Llegan las máquinas</h3>
+          <p>En 2024 Colombia redujo la deforestación un 34 % frente a la línea base de 2021, pero aun así perdió <strong>113.608 hectáreas</strong> de bosque nativo, sobre todo en el arco de deforestación de la Amazonía: Caquetá, Meta y Guaviare.</p>
+        </div>
+      </li>
+      <li class="chapter reveal">
+        <div class="chapter__art" style="--bg:linear-gradient(160deg,#ff8a5b,#ffd08a)"><img src="../assets/oxi-triste.svg" alt="" loading="lazy"></div>
+        <div class="chapter__txt">
+          <span class="chapter__n">Capítulo 3</span>
+          <h3>El fuego de la sequía</h3>
+          <p>En los periodos secos los incendios aumentan: en enero de 2025 se registraron más de <strong>2.700 focos de calor</strong>. La tala y la quema liberan toneladas de CO₂ y detienen la producción de oxígeno.</p>
+        </div>
+      </li>
+      <li class="chapter reveal">
+        <div class="chapter__art" style="--bg:linear-gradient(160deg,#6be3d3,#e6fbe9)"><img src="../assets/guardian.svg" alt="" loading="lazy"></div>
+        <div class="chapter__txt">
+          <span class="chapter__n">Capítulo 4</span>
+          <h3>Entra el Guardián</h3>
+          <p>Ahí empiezas tú. Con ayuda de Oxi, el espíritu del oxígeno, debes tomar decisiones que detengan la tala, apaguen el fuego y siembren el futuro del bosque.</p>
+          <a class="btn btn--yellow" href="prueba.html">Probar el juego</a>
+        </div>
+      </li>
+    </ol>
+
+    <ul class="stats reveal" aria-label="Datos de la deforestación">
+      <li><b data-count="113608">113.608</b><span>hectáreas de bosque nativo perdidas en 2024</span></li>
+      <li><b data-count="34" data-suffix=" %">34 %</b><span>menos deforestación que la línea base de 2021</span></li>
+      <li><b data-count="2700" data-prefix="+">+2.700</b><span>focos de calor en enero de 2025</span></li>
+    </ul>
+    <p class="source reveal">Cifras citadas en el informe del proyecto JEAE (IDEAM, 2025).</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand">
+      <div class="logo logo--foot" aria-hidden="true"><span class="logo__l1"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span><span class="logo__l2">DEL PLANETA</span></div>
+      <p><strong>JEAE</strong> · Juegos Educativos, Aprende y Enseña</p>
+      <p>Fundación Universitaria San Mateo</p>
+    </div>
+    <div>
+      <h4>Integrantes</h4>
+      <ul>
+        <li>Diego Alejandro Orjuela Quiroga</li>
+        <li>Kewin Alexis Sanchez Tique</li>
+        <li>Andres Felipe Saavedra</li>
+      </ul>
+      <h4>Docente</h4>
+      <p>José Miguel Santana Cardenas</p>
+    </div>
+  </div>
+  <p class="footer__legal wrap">Proyecto académico sin fines comerciales. Personajes e ilustraciones originales del proyecto.</p>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

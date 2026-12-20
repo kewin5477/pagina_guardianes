@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guardianes del Planeta · JEAE</title>
+  <meta name="description" content="Guardianes del Planeta: juego educativo por turnos para cuidar un bosque de la Amazonía colombiana. Proyecto JEAE.">
+  <meta name="theme-color" content="#2f9e5b">
+  <link rel="icon" type="image/svg+xml" href="assets/emblema.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="inicio" data-root="">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header" id="cabecera">
+  <a class="logo" href="index.html" aria-label="Guardianes del Planeta — ir al inicio">
+    <span class="logo__l1" aria-hidden="true"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span>
+    <span class="logo__l2" aria-hidden="true">DEL PLANETA</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="index.html" class="is-active" aria-current="page">Inicio</a>
+    <a href="html/juego.html">El juego</a>
+    <a href="html/historia.html">Historia</a>
+    <a href="html/personajes.html">Personajes</a>
+    <a href="html/noticias.html">Noticias</a>
+    <a href="html/prueba.html">Prueba</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section class="hero" id="inicio" aria-roledescription="carrusel" aria-label="Novedades de Guardianes del Planeta">
+
+  <article class="slide is-active" aria-roledescription="diapositiva" aria-label="1 de 3">
+    <img class="slide__bg" src="assets/scene-bosque.svg" alt="Un guardián con sombrero, el espíritu del oxígeno y árboles sonrientes en un bosque soleado.">
+    <div class="slide__card">
+      <img class="slide__emblem" src="assets/emblema.svg" alt="" width="84" height="84">
+      <p class="eyebrow">JEAE · Juego educativo</p>
+      <h1>Guardianes del Planeta</h1>
+      <p>Cuida un bosque de la Amazonía colombiana, toma decisiones por turnos y mantén vivo su oxígeno.</p>
+      <a class="btn btn--red" href="html/juego.html">Conocer el juego</a>
+    </div>
+  </article>
+
+  <article class="slide" aria-roledescription="diapositiva" aria-label="2 de 3" aria-hidden="true">
+    <img class="slide__bg" src="assets/scene-amenaza.svg" alt="" loading="lazy">
+    <div class="slide__card">
+      <img class="slide__emblem" src="assets/emblema.svg" alt="" width="84" height="84">
+      <p class="eyebrow">Historia</p>
+      <h2>La Amazonía te necesita</h2>
+      <p>Tala, incendios y maquinaria pesada amenazan la selva. Tus decisiones definen si el bosque respira o se apaga.</p>
+      <a class="btn btn--red" href="html/historia.html" tabindex="-1">Ver la historia</a>
+    </div>
+  </article>
+
+  <article class="slide" aria-roledescription="diapositiva" aria-label="3 de 3" aria-hidden="true">
+    <img class="slide__bg" src="assets/scene-prueba.svg" alt="" loading="lazy">
+    <div class="slide__card">
+      <img class="slide__emblem" src="assets/emblema.svg" alt="" width="84" height="84">
+      <p class="eyebrow">Demo jugable</p>
+      <h2>Prueba el simulador</h2>
+      <p>Juega una versión de prueba en el navegador: 6 turnos, 6 decisiones y un bosque que depende de ti.</p>
+      <a class="btn btn--red" href="html/prueba.html" tabindex="-1">Jugar ahora</a>
+    </div>
+  </article>
+
+  <button class="hero__arrow hero__arrow--prev" id="heroPrev" aria-label="Diapositiva anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 5l-7 7 7 7"/></svg></button>
+  <button class="hero__arrow hero__arrow--next" id="heroNext" aria-label="Diapositiva siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+  <button class="hero__pause" id="heroPause" aria-label="Pausar carrusel"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>
+
+  <div class="hero__thumbs" role="tablist" aria-label="Elegir diapositiva">
+    <button class="thumb is-active" role="tab" aria-selected="true" aria-label="Guardianes del Planeta"><img src="assets/scene-bosque.svg" alt=""><span class="thumb__bar"><i></i></span></button>
+    <button class="thumb" role="tab" aria-selected="false" aria-label="La Amazonía te necesita"><img src="assets/scene-amenaza.svg" alt="" loading="lazy"><span class="thumb__bar"><i></i></span></button>
+    <button class="thumb" role="tab" aria-selected="false" aria-label="Prueba el simulador"><img src="assets/scene-prueba.svg" alt="" loading="lazy"><span class="thumb__bar"><i></i></span></button>
+  </div>
+</section>
+
+<section class="section section--cream" id="explora">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">Explora</p>
+      <h2>Todo sobre <span class="hl">Guardianes del Planeta</span></h2>
+    </header>
+    <div class="explore">
+      <a class="feature reveal" href="html/juego.html" style="--c:#ffe9a8"><div class="feature__art"><img src="assets/guardian.svg" alt="" loading="lazy"></div><h3>El juego</h3><p>De qué trata y cómo se juega.</p></a>
+      <a class="feature reveal" href="html/historia.html" style="--c:#ffd6b0"><div class="feature__art"><img src="assets/tractor.svg" alt="" loading="lazy"></div><h3>Historia</h3><p>El problema real de la Amazonía.</p></a>
+      <a class="feature reveal" href="html/personajes.html" style="--c:#c8f2cf"><div class="feature__art"><img src="assets/lupuna.svg" alt="" loading="lazy"></div><h3>Personajes</h3><p>Árboles, Oxi y el T-800.</p></a>
+      <a class="feature reveal" href="html/noticias.html" style="--c:#c9f1ff"><div class="feature__art"><img src="assets/oxi.svg" alt="" loading="lazy"></div><h3>Noticias</h3><p>Novedades del proyecto.</p></a>
+      <a class="feature reveal" href="html/prueba.html" style="--c:#d9ecff"><div class="feature__art"><img src="assets/cedro.svg" alt="" loading="lazy"></div><h3>Prueba</h3><p>Juega la demo y mira las pantallas.</p></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand">
+      <div class="logo logo--foot" aria-hidden="true"><span class="logo__l1"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span><span class="logo__l2">DEL PLANETA</span></div>
+      <p><strong>JEAE</strong> · Juegos Educativos, Aprende y Enseña</p>
+      <p>Fundación Universitaria San Mateo</p>
+    </div>
+    <div>
+      <h4>Integrantes</h4>
+      <ul>
+        <li>Diego Alejandro Orjuela Quiroga</li>
+        <li>Kewin Alexis Sanchez Tique</li>
+        <li>Andres Felipe Saavedra</li>
+      </ul>
+      <h4>Materia</h4>
+      <p>Electiva 2</p>
+    </div>
+  </div>
+  <p class="footer__legal wrap">Proyecto académico sin fines comerciales. Personajes e ilustraciones originales del proyecto.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

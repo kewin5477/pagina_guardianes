@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noticias · Guardianes del Planeta</title>
+  <meta name="description" content="Guardianes del Planeta: juego educativo por turnos para cuidar un bosque de la Amazonía colombiana. Proyecto JEAE.">
+  <meta name="theme-color" content="#2f9e5b">
+  <link rel="icon" type="image/svg+xml" href="../assets/emblema.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="noticias" data-root="../">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header" id="cabecera">
+  <a class="logo" href="../index.html" aria-label="Guardianes del Planeta — ir al inicio">
+    <span class="logo__l1" aria-hidden="true"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span>
+    <span class="logo__l2" aria-hidden="true">DEL PLANETA</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="../index.html">Inicio</a>
+    <a href="juego.html">El juego</a>
+    <a href="historia.html">Historia</a>
+    <a href="personajes.html">Personajes</a>
+    <a href="noticias.html" class="is-active" aria-current="page">Noticias</a>
+    <a href="prueba.html">Prueba</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section class="section section--first section--news" id="noticias">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">Noticias</p>
+      <h2>Novedades del proyecto</h2>
+      <p class="lead">Lo último de Guardianes del Planeta.</p>
+    </header>
+
+    <div class="news">
+      <div class="news__hero reveal" aria-hidden="true">
+        <img src="../assets/guardian.svg" alt="" loading="lazy">
+      </div>
+      <div class="news__list">
+        <a class="ncard reveal" href="prueba.html">
+          <img src="../assets/news-pygame.svg" alt="" loading="lazy">
+          <div><span class="badge badge--done">Disponible</span><h3>¡Ya puedes probar la demo!</h3><p>Juega 6 turnos en el navegador: elige qué hacer ante el tractor, la sequía y la visita escolar, y mira cómo cambia el oxígeno del bosque.</p></div>
+        </a>
+        <a class="ncard reveal" href="personajes.html">
+          <img src="../assets/news-poo.svg" alt="" loading="lazy">
+          <div><span class="badge badge--info">Personajes</span><h3>Conoce a la Lupuna, el Cedro y el T-800</h3><p>Los árboles producen oxígeno y el tractor lo consume. Revisa la salud y el aporte de cada personaje antes de decidir.</p></div>
+        </a>
+        <a class="ncard reveal" href="juego.html">
+          <img src="../assets/news-ia.svg" alt="" loading="lazy">
+          <div><span class="badge badge--now">Cómo se juega</span><h3>Oxi, el espíritu del oxígeno</h3><p>Cuando Oxi sonríe, el bosque respira bien. Si su nivel llega a 0, el ecosistema colapsa y pierdes la partida.</p></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand">
+      <div class="logo logo--foot" aria-hidden="true"><span class="logo__l1"><i>G</i><i>U</i><i>A</i><i>R</i><i>D</i><i>I</i><i>A</i><i>N</i><i>E</i><i>S</i></span><span class="logo__l2">DEL PLANETA</span></div>
+      <p><strong>JEAE</strong> · Juegos Educativos, Aprende y Enseña</p>
+      <p>Fundación Universitaria San Mateo</p>
+    </div>
+    <div>
+      <h4>Integrantes</h4>
+      <ul>
+        <li>Diego Alejandro Orjuela Quiroga</li>
+        <li>Kewin Alexis Sanchez Tique</li>
+        <li>Andres Felipe Saavedra</li>
+      </ul>
+      <h4>Docente</h4>
+      <p>José Miguel Santana Cardenas</p>
+    </div>
+  </div>
+  <p class="footer__legal wrap">Proyecto académico sin fines comerciales. Personajes e ilustraciones originales del proyecto.</p>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
